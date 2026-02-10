@@ -1,0 +1,11 @@
+# virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# logs
+*.log
+
+# python cache
+__pycache__/
